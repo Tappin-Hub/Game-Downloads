@@ -15,12 +15,12 @@
                   {
                       "id":  "hood-zombies",
                       "name":  "Hood Zombies",
-                      "version":  "0.2",
+                      "version":  "0.3",
                       "description":  "Round-based zombie shooter, solo or 1 to 4 player co-op. With friends (needs internet): one picks Host co-op and shares the code, the others type it and press Join. WASD to move, Shift to sprint, mouse to aim and fire, R to reload, E to interact (hold to rebuild boards or revive a friend), 1 and 2 or scroll to switch weapons, G grenade, F flame bomb, V landmine, Esc frees the cursor (then Q leaves), Alt+F4 quits.",
-                      "whatsNew":  "Play with up to 4 friends using a join code, with downed and revive. New street area behind three doors, the AK-47, PPSh-41 and M16, plus grenades, flame bombs and landmines. There is no sound yet.",
-                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.2/hood-zombies-0.2.zip",
-                      "size":  58600861,
-                      "sha256":  "5e34de58cc1483862b642777095cb3fbe6de9d08aa44e024951860414ed58868",
+                      "whatsNew":  "New M1014 shotgun that one-shots zombies in the early rounds. Gun prices changed (MP5 1200, M16 2000, AK-47 1500) and refilling ammo costs 500 for every gun. Everyone in a co-op match needs the same version, so update before you join.",
+                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.3/hood-zombies-0.3.zip",
+                      "size":  58672357,
+                      "sha256":  "519d63c88fb7c7892347a55d762f71d87d25b107a44041274180b391f81412ce",
                       "run":  "HoodZombies.exe",
                       "needsInternet":  false
                   }
