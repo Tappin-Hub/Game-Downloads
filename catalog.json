@@ -15,15 +15,15 @@
                   {
                       "id":  "hood-zombies",
                       "name":  "Hood Zombies",
-                      "version":  "0.4",
-                      "description":  "Round-based zombie shooter, solo or 1 to 4 player co-op. Press START, then Play solo, or Host co-op and share the code, or type a friend\u0027s code and press Join (co-op needs internet). WASD to move, Shift to sprint, mouse to aim and fire, R to reload, E to interact (hold to rebuild boards or revive a friend; also opens the Mystery Box at the SWAT van), 1 and 2 or scroll to switch weapons, G grenade, F flame bomb, V landmine, Esc frees the cursor (then Q leaves), Alt+F4 quits.",
-                      "whatsNew":  "New start screen. A Mystery Box at the crashed SWAT van: pay 1000 points for a random gun. Eight new guns: M1911 Burst, Coach Gun, M870, M10, M4A1, RPK, M249 and M40. Everyone in a co-op match needs the same version, so update before you join.",
-                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.4/hood-zombies-0.4.zip",
-                      "size":  63366738,
-                      "sha256":  "c5b7b1a8c8703ea1f8806d172a1e4501d5e6afc6ad7c4b25bed8cee2ee28920e",
+                      "version":  "0.5",
+                      "description":  "Round-based zombie shooter, solo or 1 to 4 player co-op. Press START, then Play solo, or Host co-op and share the code, or type a friend\u0027s code and press Join (co-op needs internet). WASD to move, Shift to sprint, mouse to aim and fire, R to reload, C to stab with a knife, E to interact (hold to rebuild boards or revive a friend; also uses the Mystery Box at the SWAT van and the Weapon Overclocker), 1 and 2 or scroll to switch weapons, G grenade, F flame bomb, V landmine, Esc frees the cursor (then Q leaves), Alt+F4 quits.",
+                      "whatsNew":  "New: a knife (press C), and a Weapon Overclocker that upgrades any of the 14 guns for 5000 points. Headshots and grenades now blow zombies apart, and zombies that lose a leg crawl. Everyone in a co-op match needs the same version, so update before you join.",
+                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.5/hood-zombies-0.5.zip",
+                      "size":  63605586,
+                      "sha256":  "367b2f4603c5f031c304f7d4db2a7aeff3cee0f301326467017848fea5a6605c",
                       "run":  "HoodZombies.exe",
                       "needsInternet":  false,
-                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.4/hood-zombies-0.4-picture.jpg"
+                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.5/hood-zombies-0.5-picture.jpg"
                   }
               ]
 }
