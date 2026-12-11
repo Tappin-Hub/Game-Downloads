@@ -15,15 +15,15 @@
                   {
                       "id":  "hood-zombies",
                       "name":  "Hood Zombies",
-                      "version":  "0.5",
+                      "version":  "0.6",
                       "description":  "Round-based zombie shooter, solo or 1 to 4 player co-op. Press START, then Play solo, or Host co-op and share the code, or type a friend\u0027s code and press Join (co-op needs internet). WASD to move, Shift to sprint, mouse to aim and fire, R to reload, C to stab with a knife, E to interact (hold to rebuild boards or revive a friend; also uses the Mystery Box at the SWAT van and the Weapon Overclocker), 1 and 2 or scroll to switch weapons, G grenade, F flame bomb, V landmine, Esc frees the cursor (then Q leaves), Alt+F4 quits.",
-                      "whatsNew":  "New: a knife (press C), and a Weapon Overclocker that upgrades any of the 14 guns for 5000 points. Headshots and grenades now blow zombies apart, and zombies that lose a leg crawl. Everyone in a co-op match needs the same version, so update before you join.",
-                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.5/hood-zombies-0.5.zip",
-                      "size":  63605586,
-                      "sha256":  "367b2f4603c5f031c304f7d4db2a7aeff3cee0f301326467017848fea5a6605c",
+                      "whatsNew":  "New: a much bigger map. Buy the front gate to reach the street, the gas station, an Auto Shop and a lot with a crashed van, and the alley gate for a new wall gun. New guns: AK-47 and PPSh-41. Throw the main power switch in the Auto Shop to wake the Weapon Overclocker, the ATM and the garage bay door. The ATM saves up to 5,000 points between runs. Everyone in a co-op match needs the same version, so update before you join.",
+                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.6/hood-zombies-0.6.zip",
+                      "size":  64702896,
+                      "sha256":  "a54b293ae86bcf9c729f5868f31355e14391b4bad6399fe01b7ccd8b4efd88ef",
                       "run":  "HoodZombies.exe",
                       "needsInternet":  false,
-                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.5/hood-zombies-0.5-picture.jpg"
+                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.6/hood-zombies-0.6-picture.jpg"
                   }
               ]
 }
