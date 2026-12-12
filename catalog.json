@@ -15,15 +15,15 @@
                   {
                       "id":  "hood-zombies",
                       "name":  "Hood Zombies",
-                      "version":  "0.7",
-                      "description":  "Round-based zombie shooter, solo or 1 to 4 player co-op. Press START, then Play solo, or Host co-op and share the code, or type a friend\u0027s code and press Join (co-op needs internet). WASD to move, Shift to sprint, mouse to aim and fire, R to reload, C to stab with a knife, E to interact (hold to rebuild boards or revive a friend; also uses the Mystery Box at the SWAT van and the Weapon Overclocker), 1 and 2 or scroll to switch weapons, G grenade, F flame bomb, V landmine, Esc or P pauses a solo game (in co-op Esc frees the cursor, then Q leaves), Alt+F4 quits.",
-                      "whatsNew":  "New: sound! Also dog rounds, Max Ammo and 2X Points power-ups, three wonder weapons from the SWAT van (grenade launcher, laser rifle, spiked bat), a pause menu for solo, and a report of kills and points when a run ends. Grenades, mines and flame bombs you\u0027ve bought now top up each round. Everyone in a co-op match needs the same version, so update before you join.",
-                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.7/hood-zombies-0.7.zip",
-                      "size":  75169709,
-                      "sha256":  "ab629e8e8c0f7e3b8ad627770dea947ae3b973ca1eb5f8e08abcbee14c12fe3b",
+                      "version":  "0.8",
+                      "description":  "Round-based zombie shooter, solo or 1 to 4 player co-op. Press START, then Play solo, or Host co-op and share the code, or type a friend\u0027s code and press Join (co-op needs internet). WASD to move, Shift to sprint, mouse to look and fire, hold right mouse to aim down sights, R to reload, C to stab with a knife, E to interact (hold to rebuild boards or revive a friend; also uses the Mystery Box at the SWAT van and the Weapon Overclocker), 1 and 2 or scroll to switch weapons, G grenade, F flame bomb, V landmine, Esc or P pauses a solo game (in co-op Esc frees the cursor, then Q leaves), Alt+F4 quits.",
+                      "whatsNew":  "New: aim down sights. Hold the right mouse button to bring the gun to your eye for tighter shots (the M40 has a scope); you walk slower while aiming. Police sirens now drive past near the edge of the map and when you open the SWAT van. Everyone in a co-op match needs the same version, so update before you join.",
+                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.8/hood-zombies-0.8.zip",
+                      "size":  75169088,
+                      "sha256":  "eaa42d7e22cff114549aed02863ea218915abef695e1adf42008fa304658ba75",
                       "run":  "HoodZombies.exe",
                       "needsInternet":  false,
-                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.7/hood-zombies-0.7-picture.jpg"
+                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.8/hood-zombies-0.8-picture.jpg"
                   }
               ]
 }
