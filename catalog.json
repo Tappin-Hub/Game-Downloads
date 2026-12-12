@@ -3,14 +3,14 @@
                   {
                       "id":  "conquest-of-rasknova",
                       "name":  "Conquest of Rasknova",
-                      "version":  "78",
-                      "description":  "A 3D fantasy game that plays in your web browser. Your saved games stay in that browser.",
-                      "whatsNew":  "Version 78: new looks for the shaman and the rogue, and new movement animations.",
-                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/conquest-of-rasknova-v78/conquest-of-rasknova-78.zip",
-                      "size":  31294459,
-                      "sha256":  "3873022589a79f64b9ac3c0c5d07540ec1f3163cf4d1a443cb49c8773da2e1cf",
-                      "run":  "index.html",
-                      "needsInternet":  true
+                      "version":  "79",
+                      "description":  "Your orc takes on the human, elf and dwarf lands, in first person, by land and sea. WASD to move, Shift to run, mouse to look, click to strike, 1 2 3 for skills, T skill tree, I inventory, E to use, F war table, H whistles for your wolf, M map, Esc pause and save. F5 to F8 switch class (warrior, shaman, rogue, necromancer). Saved games from the old browser version do not carry over.",
+                      "whatsNew":  "A whole new game: Rasknova has been rebuilt as a Windows game. First person, sailing and sea battles, a dragon, your own cities, troops, farms, mines and raids, quests, gear and loot, a dire wolf to ride, a world map and all new sound. Saved games from the browser version do not carry over.",
+                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/conquest-of-rasknova-v79/conquest-of-rasknova-79.zip",
+                      "size":  395398363,
+                      "sha256":  "26a30283e507db0522432036e0749de64781ae511197d1774b0446bf7e3f939f",
+                      "run":  "Rasknova.exe",
+                      "needsInternet":  false
                   },
                   {
                       "id":  "hood-zombies",
