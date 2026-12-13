@@ -15,15 +15,15 @@
                   {
                       "id":  "hood-zombies",
                       "name":  "Hood Zombies",
-                      "version":  "0.10",
+                      "version":  "0.11",
                       "description":  "Round-based zombie shooter, solo or 1 to 4 player co-op. Two maps: Jay\u0027s Jays and the Grand Undead Station, a street with the subway under it. Guns level up as you get kills, unlocking sights, attachments and camos in the Armory (main menu, or E at a workbench). Press START, pick a map, then Play solo, or Host co-op and share the code, or type a friend\u0027s code and press Join (co-op needs internet). WASD to move, Shift to sprint, mouse to look and fire, hold right mouse to aim down sights, R to reload, C to stab with a knife, E to interact (hold to rebuild boards or revive a friend; also uses the Mystery Box at the SWAT van and the Weapon Overclocker), 1 and 2 or scroll to switch weapons, G grenade, F flame bomb, V landmine, Esc or P pauses a solo game (in co-op Esc frees the cursor, then Q leaves), Alt+F4 quits.",
-                      "whatsNew":  "Guns now level up as you get kills and unlock sights, attachments and camos in the new Armory (main menu, or E at a workbench). Grand Undead Station now starts on a street with the Rob Chicken restaurant, and you buy your way down into the subway. New: the Helper Hands perk, a cleaver that replaces your knife, and zombies that leap onto the moving train and climb in. Everyone needs the same version, so update before you join.",
-                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.10/hood-zombies-0.10.zip",
-                      "size":  82186387,
-                      "sha256":  "ff83fc4b92264a633c52f42b839aa52859ff7c6f386c9247c3d442981768824d",
+                      "whatsNew":  "Zombies are harder to hold off: they move faster, swing quicker and step in as they attack, tear boards down and climb through faster, and arrive more often. New sounds for rebuilding boards. The Armory Workbench is behind the far end of the counter in Jay\u0027s Jays, and by Rob Chicken at the station. Everyone needs the same version, so update before you join.",
+                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.11/hood-zombies-0.11.zip",
+                      "size":  84022845,
+                      "sha256":  "95e2397090a833641f33bf6c44949771f488b8a87f24c94214e02f0b82dc2b12",
                       "run":  "HoodZombies.exe",
                       "needsInternet":  false,
-                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.10/hood-zombies-0.10-start.jpg"
+                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.11/hood-zombies-0.11-picture.jpg"
                   }
               ]
 }
