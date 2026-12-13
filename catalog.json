@@ -3,12 +3,12 @@
                   {
                       "id":  "conquest-of-rasknova",
                       "name":  "Conquest of Rasknova",
-                      "version":  "79",
-                      "description":  "Your orc takes on the human, elf and dwarf lands, in first person, by land and sea. WASD to move, Shift to run, mouse to look, click to strike, 1 2 3 for skills, T skill tree, I inventory, E to use, F war table, H whistles for your wolf, M map, Esc pause and save. F5 to F8 switch class (warrior, shaman, rogue, necromancer). Saved games from the old browser version do not carry over.",
-                      "whatsNew":  "A whole new game: Rasknova has been rebuilt as a Windows game. First person, sailing and sea battles, a dragon, your own cities, troops, farms, mines and raids, quests, gear and loot, a dire wolf to ride, a world map and all new sound. Saved games from the browser version do not carry over.",
-                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/conquest-of-rasknova-v79/conquest-of-rasknova-79.zip",
-                      "size":  395398363,
-                      "sha256":  "26a30283e507db0522432036e0749de64781ae511197d1774b0446bf7e3f939f",
+                      "version":  "80",
+                      "description":  "Your orc takes on the human, elf and dwarf lands, in first person, by land and sea. WASD to move, Shift to run, mouse to look, click to strike and hold for a power attack, right mouse to block or ward, 1 2 3 for skills, T skill tree, I inventory, E to use, F war table, H whistles for your wolf, M map, Esc pause and save. F5 to F8 switch class (warrior, shaman, rogue, necromancer). Saved games from the old browser version do not carry over.",
+                      "whatsNew":  "Fighting is rebuilt: tap to cut, hold for a power attack, right mouse to block (time it well to parry), click while blocking to bash, and watch your stamina. Casters hold for a heavy cast and right click to ward. Enemies guard, stagger and wind up heavy blows, and people fall the way you hit them. All twelve skills have new moves and effects, and the totem is new. Every soldier and townsperson has a new model. You can now claim watchtowers, which send a war party of your own out on the roads.",
+                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/conquest-of-rasknova-v80/conquest-of-rasknova-80.zip",
+                      "size":  377323453,
+                      "sha256":  "e10efd54a5cc996c700a30bd59c0b6835dc86bd22472afce6f90afc89c51beb1",
                       "run":  "Rasknova.exe",
                       "needsInternet":  false
                   },
