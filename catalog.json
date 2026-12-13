@@ -15,15 +15,15 @@
                   {
                       "id":  "hood-zombies",
                       "name":  "Hood Zombies",
-                      "version":  "0.9",
-                      "description":  "Round-based zombie shooter, solo or 1 to 4 player co-op. Two maps: Jay\u0027s Jays and the Grand Undead Station, an underground subway. Press START, pick a map, then Play solo, or Host co-op and share the code, or type a friend\u0027s code and press Join (co-op needs internet). WASD to move, Shift to sprint, mouse to look and fire, hold right mouse to aim down sights, R to reload, C to stab with a knife, E to interact (hold to rebuild boards or revive a friend; also uses the Mystery Box at the SWAT van and the Weapon Overclocker), 1 and 2 or scroll to switch weapons, G grenade, F flame bomb, V landmine, Esc or P pauses a solo game (in co-op Esc frees the cursor, then Q leaves), Alt+F4 quits.",
-                      "whatsNew":  "New map: Grand Undead Station, an underground subway loop with three stops and a train you can ride. It has new perk machines (double health, faster reload and fire, double damage), which need the power switched on at the third stop. Pick the map after pressing START. In co-op the host chooses it. Everyone needs the same version, so update before you join.",
-                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.9/hood-zombies-0.9.zip",
-                      "size":  79974907,
-                      "sha256":  "20d42ff57b7f09cec0967ae0c1e8285ff77f7b4f14d1775540addfcd8ec6c333",
+                      "version":  "0.10",
+                      "description":  "Round-based zombie shooter, solo or 1 to 4 player co-op. Two maps: Jay\u0027s Jays and the Grand Undead Station, a street with the subway under it. Guns level up as you get kills, unlocking sights, attachments and camos in the Armory (main menu, or E at a workbench). Press START, pick a map, then Play solo, or Host co-op and share the code, or type a friend\u0027s code and press Join (co-op needs internet). WASD to move, Shift to sprint, mouse to look and fire, hold right mouse to aim down sights, R to reload, C to stab with a knife, E to interact (hold to rebuild boards or revive a friend; also uses the Mystery Box at the SWAT van and the Weapon Overclocker), 1 and 2 or scroll to switch weapons, G grenade, F flame bomb, V landmine, Esc or P pauses a solo game (in co-op Esc frees the cursor, then Q leaves), Alt+F4 quits.",
+                      "whatsNew":  "Guns now level up as you get kills and unlock sights, attachments and camos in the new Armory (main menu, or E at a workbench). Grand Undead Station now starts on a street with the Rob Chicken restaurant, and you buy your way down into the subway. New: the Helper Hands perk, a cleaver that replaces your knife, and zombies that leap onto the moving train and climb in. Everyone needs the same version, so update before you join.",
+                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.10/hood-zombies-0.10.zip",
+                      "size":  82186387,
+                      "sha256":  "ff83fc4b92264a633c52f42b839aa52859ff7c6f386c9247c3d442981768824d",
                       "run":  "HoodZombies.exe",
                       "needsInternet":  false,
-                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.9/hood-zombies-0.9-picture.jpg"
+                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.10/hood-zombies-0.10-picture.jpg"
                   }
               ]
 }
