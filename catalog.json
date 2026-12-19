@@ -15,15 +15,15 @@
                   {
                       "id":  "hood-zombies",
                       "name":  "Hood Zombies",
-                      "version":  "0.12",
-                      "description":  "Round-based zombie shooter, solo or 1 to 4 player co-op. Two maps: Jay\u0027s Jays and the Grand Undead Station, a street with the subway under it. Guns level up as you get kills, unlocking sights, attachments and camos in the Armory (main menu, or E at a workbench). Press START, pick a map, then Play solo, or Host co-op and share the code, or type a friend\u0027s code and press Join (co-op needs internet). WASD to move, Shift to sprint, mouse to look and fire, hold right mouse to aim down sights, R to reload, C to stab with a knife, E to interact (hold to rebuild boards or revive a friend; also uses the Mystery Box at the SWAT van and the Weapon Overclocker), 1 and 2 or scroll to switch weapons, G grenade, F flame bomb, V landmine, Q to use your Jawbreaker (pick your pack on the start menu, buy with E at a dispenser), Esc or P pauses a solo game (in co-op Esc frees the cursor, then Q leaves), Alt+F4 quits.",
-                      "whatsNew":  "New: Jawbreaker dispensers that sell random buffs. Pick 5 of 8 flavours on the start menu, press E at a dispenser to buy, and Q to use Ghost Pepper or Emergency Exit. New Nuke power-up that kills every zombie. Power-ups now drop less often, and not at all in dog rounds apart from the last dog. At Grand Undead Station you now start down on the Main Concourse, and the barrier opens the way up to the street. In Jay\u0027s Jays the Armory Workbench is now in the Auto Shop. Everyone needs the same version, so update before you join.",
-                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.12/hood-zombies-0.12.zip",
-                      "size":  84613846,
-                      "sha256":  "ffb187639d069d51795295966b8f6335ad90c168aec5c71032d14ffdd8e5971c",
+                      "version":  "0.13",
+                      "description":  "Round-based zombie shooter, solo or 1 to 4 player co-op. Two maps: Jay\u0027s Jays and the Grand Undead Station, a street with the subway under it. Guns level up as you get kills, unlocking sights, attachments and camos in the Armory (main menu, or E at a workbench). Press START, pick a map, then Play solo, or Host co-op and share the code, or type a friend\u0027s code and press Join (co-op needs internet). WASD to move, Shift to sprint, mouse to look and fire, hold right mouse to aim down sights, R to reload, C to stab with a knife, E to interact (hold to rebuild boards or revive a friend; also uses the Mystery Box at the SWAT van and the Weapon Overclocker), 1 and 2 or scroll to switch weapons, G grenade, F flame bomb, V landmine, Q to use your Jawbreaker (pick your pack on the start menu, buy with E at a dispenser), Tab for the scoreboard, a PS4 or Xbox controller also works and keys can be changed under CONTROLS, Esc or P pauses a solo game (in co-op Esc frees the cursor, then Q leaves), Alt+F4 quits.",
+                      "whatsNew":  "New: Uncommon and Rare Jawbreakers that you earn by playing and keep between runs, and SWAT zombies from round 8 with helmets, vests and much more health. Controller support (PS4 or Xbox) and a CONTROLS screen to change your keys. A scoreboard (hold Tab) and a HIGH SCORES screen. A new look for the solo or host player, and a new cleaver model and swing. The dispenser at Jay\u0027s Jays is now outside, left of the front gate. Everyone needs the same version, so update before you join.",
+                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.13/hood-zombies-0.13.zip",
+                      "size":  87683677,
+                      "sha256":  "65e6d4ba7ffe82a5d97249eba6b5a182706aa8dfb193aa407e13846246935dc7",
                       "run":  "HoodZombies.exe",
                       "needsInternet":  false,
-                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.12/hood-zombies-0.12-picture.jpg"
+                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.13/hood-zombies-0.13-picture.jpg"
                   }
               ]
 }
