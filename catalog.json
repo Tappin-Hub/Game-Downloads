@@ -3,12 +3,12 @@
                   {
                       "id":  "conquest-of-rasknova",
                       "name":  "Conquest of Rasknova",
-                      "version":  "80",
-                      "description":  "Your orc takes on the human, elf and dwarf lands, in first person, by land and sea. WASD to move, Shift to run, mouse to look, click to strike and hold for a power attack, right mouse to block or ward, 1 2 3 for skills, T skill tree, I inventory, E to use, F war table, H whistles for your wolf, M map, Esc pause and save. F5 to F8 switch class (warrior, shaman, rogue, necromancer). Saved games from the old browser version do not carry over.",
-                      "whatsNew":  "Fighting is rebuilt: tap to cut, hold for a power attack, right mouse to block (time it well to parry), click while blocking to bash, and watch your stamina. Casters hold for a heavy cast and right click to ward. Enemies guard, stagger and wind up heavy blows, and people fall the way you hit them. All twelve skills have new moves and effects, and the totem is new. Every soldier and townsperson has a new model. You can now claim watchtowers, which send a war party of your own out on the roads.",
-                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/conquest-of-rasknova-v80/conquest-of-rasknova-80.zip",
-                      "size":  377323453,
-                      "sha256":  "e10efd54a5cc996c700a30bd59c0b6835dc86bd22472afce6f90afc89c51beb1",
+                      "version":  "81",
+                      "description":  "Your orc takes on the human, elf and dwarf lands, in first person, by land and sea, across three lands. Pick your orc\u0027s class and name when you start a new game. C dodges (warrior). WASD to move, Shift to run, mouse to look, click to strike and hold for a power attack, right mouse to block or ward, 1 2 3 for skills, T skill tree, I inventory, E to use, F war table, H whistles for your wolf, M map, Esc pause and save. F5 to F8 switch class (warrior, shaman, rogue, necromancer). Saved games from the old browser version do not carry over.",
+                      "whatsNew":  "A third continent, three times the size of both islands together: 20 cities including three capitals (Troy for the humans), 10 forts, 20 watchtowers, troll caves, mines, kobold outposts and two new dragons. Sail there from your old pier and press E to go ashore. A new game now opens with an intro flight and lets you pick and name your orc. Also: harbours, escort ships and naval research, fort walls you can walk on and break, tall grass to hide in, a warrior dodge (C), fort patrols with siege weapons, and tougher foes past level 8. Archers can no longer shoot through hills.",
+                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/conquest-of-rasknova-v81/conquest-of-rasknova-81.zip",
+                      "size":  614491207,
+                      "sha256":  "0503880129f7ada0cba37d04429cb88c04199440ed6eb1566c121965c44ec09e",
                       "run":  "Rasknova.exe",
                       "needsInternet":  false
                   },
