@@ -15,15 +15,15 @@
                   {
                       "id":  "hood-zombies",
                       "name":  "Hood Zombies",
-                      "version":  "0.13",
+                      "version":  "0.14",
                       "description":  "Round-based zombie shooter, solo or 1 to 4 player co-op. Two maps: Jay\u0027s Jays and the Grand Undead Station, a street with the subway under it. Guns level up as you get kills, unlocking sights, attachments and camos in the Armory (main menu, or E at a workbench). Press START, pick a map, then Play solo, or Host co-op and share the code, or type a friend\u0027s code and press Join (co-op needs internet). WASD to move, Shift to sprint, mouse to look and fire, hold right mouse to aim down sights, R to reload, C to stab with a knife, E to interact (hold to rebuild boards or revive a friend; also uses the Mystery Box at the SWAT van and the Weapon Overclocker), 1 and 2 or scroll to switch weapons, G grenade, F flame bomb, V landmine, Q to use your Jawbreaker (pick your pack on the start menu, buy with E at a dispenser), Tab for the scoreboard, a PS4 or Xbox controller also works and keys can be changed under CONTROLS, Esc or P pauses a solo game (in co-op Esc frees the cursor, then Q leaves), Alt+F4 quits.",
-                      "whatsNew":  "New: Uncommon and Rare Jawbreakers that you earn by playing and keep between runs, and SWAT zombies from round 8 with helmets, vests and much more health. Controller support (PS4 or Xbox) and a CONTROLS screen to change your keys. A scoreboard (hold Tab) and a HIGH SCORES screen. A new look for the solo or host player, and a new cleaver model and swing. The dispenser at Jay\u0027s Jays is now outside, left of the front gate. Everyone needs the same version, so update before you join.",
-                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.13/hood-zombies-0.13.zip",
-                      "size":  87683677,
-                      "sha256":  "65e6d4ba7ffe82a5d97249eba6b5a182706aa8dfb193aa407e13846246935dc7",
+                      "whatsNew":  "Grand Undead Station: stops 2 and 3 are rebuilt with new rooms you buy your way into (Storage Bay, Overclock Chamber, Transformer Hall and Control Room), so reaching the power switch now costs 3,250 points in gates. The train car is rebuilt with proper doors and windows, and zombies hop on to board it. Zombies, K-9 dogs and SWAT zombies have more detail and new animations (SWAT has its own heavy walk and hammer-fist slam). Puddles, blood and oil now look like soft stains instead of black plates, and Jay\u0027s Jays has more detail on the checkout counter and the buildings in the distance. Everyone needs the same version, so update before you join.",
+                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.14/hood-zombies-0.14.zip",
+                      "size":  89893460,
+                      "sha256":  "de9d5845bde5b3318f918ff07b121772820be1d397dac82d2049375c20d39957",
                       "run":  "HoodZombies.exe",
                       "needsInternet":  false,
-                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.13/hood-zombies-0.13-picture.jpg"
+                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.14/hood-zombies-0.14-picture.jpg"
                   }
               ]
 }
