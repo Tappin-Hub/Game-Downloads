@@ -15,15 +15,15 @@
                   {
                       "id":  "hood-zombies",
                       "name":  "Hood Zombies",
-                      "version":  "0.16",
+                      "version":  "0.17",
                       "description":  "Round-based zombie shooter, solo or 1 to 4 player co-op. Three maps: Jay\u0027s Jays, the Grand Undead Station (a street with the subway under it) and the Island of Liberty, a storm-lashed island with a dock, a cargo yard and a giant statue. Guns level up as you get kills, unlocking sights, attachments and camos in the Armory (main menu, or E at a workbench). Press START, pick a map, then Play solo, or Host co-op and share the code, or type a friend\u0027s code and press Join (co-op needs internet). WASD to move, Shift to sprint, mouse to look and fire, hold right mouse to aim down sights, R to reload, C to stab with a knife, E to interact (hold to rebuild boards or revive a friend; also uses the Mystery Box at the SWAT van and the Weapon Overclocker), 1 and 2 or scroll to switch weapons, G grenade, F flame bomb, V landmine, Q to use your Jawbreaker (pick your pack on the start menu, buy with E at a dispenser), Tab for the scoreboard, a PS4 or Xbox controller also works and keys can be changed under CONTROLS, Esc or P pauses a solo game (in co-op Esc frees the cursor, then Q leaves), Alt+F4 quits.",
-                      "whatsNew":  "Island of Liberty fixes: both staircases inside the statue now run clear from the pedestal all the way up to the crown deck (zombie breach alcoves were blocking them halfway up), and the RPK wall gun is gone from the Zone 3 fort, with the M1014 moved to the middle of that wall. Everyone needs the same version, so update before you join.",
-                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.16/hood-zombies-0.16.zip",
-                      "size":  113147152,
-                      "sha256":  "8e820742d47ee5407b77cccf89a07cee4e622b3ee383faba860a999d7beaf37b",
+                      "whatsNew":  "ATM limit now grows as you level up: the level 5, 15, 23, 30, 38 and 44 ATM credit rewards also raise the ATM\u0027s limit by the same amount (it used to stay at 5,000, so a credit could be lost if your bank was nearly full), and the ATM screen shows your current limit. On the Island of Liberty, the checkpoint sandbag walls are now about waist height and thicker, and the MILITARY CHECKPOINT ALPHA and ABANDONED signs also face the statue side. Everyone needs the same version, so update before you join.",
+                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.17/hood-zombies-0.17.zip",
+                      "size":  112930125,
+                      "sha256":  "762eb8b31359c6c66b25d7ac5b6185221e38fb5a0a8acb2042120ccac50481a2",
                       "run":  "HoodZombies.exe",
                       "needsInternet":  false,
-                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.16/hood-zombies-0.16-picture.jpg"
+                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.17/hood-zombies-0.17-picture.jpg"
                   }
               ]
 }
