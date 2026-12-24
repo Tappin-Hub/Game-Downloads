@@ -15,15 +15,15 @@
                   {
                       "id":  "hood-zombies",
                       "name":  "Hood Zombies",
-                      "version":  "0.22",
+                      "version":  "0.23",
                       "description":  "Round-based zombie shooter, solo or 1 to 4 player co-op. Three maps: Jay\u0027s Jays (now with the Hotel Orion), the Grand Undead Station (a street with the subway under it) and the Island of Liberty, a storm-lashed island with a dock, a cargo yard and a giant statue. Guns level up as you get kills, unlocking sights, attachments and camos in the Armory (main menu, or E at a workbench). Press START, pick a map, then Play solo, or Host co-op and share the code, or type a friend\u0027s code and press Join (co-op needs internet). WASD to move, Shift to sprint, mouse to look and fire, hold right mouse to aim down sights, R to reload, C to stab with a knife, E to interact (hold to rebuild boards or revive a friend; also uses the Mystery Box at the SWAT van and the Weapon Overclocker), 1 and 2 or scroll to switch weapons (3 for a third gun with the Extra Limb perk), G grenade, F flame bomb, V landmine, Q to use your Jawbreaker (pick your pack on the start menu, buy with E at a dispenser), Tab for the scoreboard, a PS4 or Xbox controller also works and keys can be changed under CONTROLS, Esc or P pauses a solo game (in co-op Esc frees the cursor, then Q leaves), Alt+F4 quits.",
-                      "whatsNew":  "Music: turn on the power and speakers on Jay\u0027s Jays and in the Station play five songs on shuffle. Guns: every gunshot now lands with the trigger. Dogs growl, howl and snarl instead of barking. Island of Liberty: barbed wire clears when you buy its barricade, the statue no longer blocks you near the top, and the top of the scaffold has railings. All maps: you no longer hop going down stairs. Jay\u0027s Jays: the flickering walls in Hotel Orion are fixed. Everyone needs the same version, so update before you join.",
-                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.22/hood-zombies-0.22.zip",
-                      "size":  168490646,
-                      "sha256":  "a2cab9871d3de4fd587c8c8f7ead1ef01fe5d935d34f972822d9463cf7cb2dbb",
+                      "whatsNew":  "Grand Undead Station: a new Stop 4, the Sunken Floodway and Deep Vault. Ride the train there or buy the blast door (2,250). It has a drainage pump, a cooling valve, the Street Runner perk (faster sprint) and three free train upgrades: a ram, a roof turret and electric window bars. A second loop of track now runs beside the train\u0027s, and the RPK moved to Stop 4. All maps: a new Overclocker machine and upgrade show, a new attack dog, and zombie drops no longer float up high. Jay\u0027s Jays: the music plays over an intercom on every floor of the hotel, and music is louder. Everyone needs the same version, so update before you join.",
+                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.23/hood-zombies-0.23.zip",
+                      "size":  211755999,
+                      "sha256":  "3b3db18f5aff84bc3d3a70ff0b0490d1e951bda51e103c39dfee72ea6c693da7",
                       "run":  "HoodZombies.exe",
                       "needsInternet":  false,
-                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.22/hood-zombies-0.22-picture.jpg"
+                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.23/hood-zombies-0.23-picture.jpg"
                   }
               ]
 }
