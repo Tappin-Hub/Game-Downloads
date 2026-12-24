@@ -15,15 +15,15 @@
                   {
                       "id":  "hood-zombies",
                       "name":  "Hood Zombies",
-                      "version":  "0.24",
+                      "version":  "0.25",
                       "description":  "Round-based zombie shooter, solo or 1 to 4 player co-op. Three maps: Jay\u0027s Jays (now with the Hotel Orion), the Grand Undead Station (a street with the subway under it) and the Island of Liberty, a storm-lashed island with a dock, a cargo yard and a giant statue. Guns level up as you get kills, unlocking sights, attachments and camos in the Armory (main menu, or E at a workbench). Press START, pick a map, then Play solo, or Host co-op and share the code, or type a friend\u0027s code and press Join (co-op needs internet). WASD to move, Shift to sprint, mouse to look and fire, hold right mouse to aim down sights, R to reload, C to stab with a knife, E to interact (hold to rebuild boards or revive a friend; also uses the Mystery Box at the SWAT van and the Weapon Overclocker), 1 and 2 or scroll to switch weapons (3 for a third gun with the Extra Limb perk), G grenade, F flame bomb, V landmine, Q to use your Jawbreaker (pick your pack on the start menu, buy with E at a dispenser), Tab for the scoreboard, a PS4 or Xbox controller also works and keys can be changed under CONTROLS, Esc or P pauses a solo game (in co-op Esc frees the cursor, then Q leaves), Alt+F4 quits.",
-                      "whatsNew":  "Zombies: the police and riot officers are rebuilt with far more detail and move with hips and spines, so they no longer wobble in high rounds. Grand Undead Station: Stop 4 now sits right over the tracks, with a platform on each side and the mezzanine, checkpoint and Deep Vault above and behind them. The RPK is on the checkpoint wall. New brass knuckles. All maps: you can no longer buy a jawbreaker through a wall. Jay\u0027s Jays: the Hotel Orion and its sign stay dark until you turn the power on, then light up floor by floor. Everyone needs the same version, so update before you join.",
-                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.24/hood-zombies-0.24.zip",
-                      "size":  307955182,
-                      "sha256":  "6721cf5ddc9ed29c8dc2286d88ade742e7a9b372a48b6cc47ca4e2245a18f9f8",
+                      "whatsNew":  "Fixed: after playing the subway, your next game could start with no zombies. Train: zombies now stay at their normal pace until the doors are shut and the train is rolling, and slow down again as it brakes. The flooded water at Stop 4 and the train\u0027s electric window bars now slow them properly. Controller: you no longer get stuck after picking a map; it starts on PLAY SOLO. You still need a keyboard to type a name or co-op code. Everyone needs the same version, so update before you join.",
+                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.25/hood-zombies-0.25.zip",
+                      "size":  307955825,
+                      "sha256":  "58795cbe7362ad5c46e1dcf3ee4e264d68a62b8b98710145bb609f2b55bc727e",
                       "run":  "HoodZombies.exe",
                       "needsInternet":  false,
-                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.24/hood-zombies-0.24-picture.jpg"
+                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.25/hood-zombies-0.25-picture.jpg"
                   }
               ]
 }
