@@ -15,15 +15,15 @@
                   {
                       "id":  "hood-zombies",
                       "name":  "Hood Zombies",
-                      "version":  "0.26",
+                      "version":  "0.27",
                       "description":  "Round-based zombie shooter, solo or 1 to 4 player co-op. Four maps: Jay\u0027s Jays (now with the Hotel Orion), the Grand Undead Station (a street with the subway under it), the Island of Liberty, a storm-lashed island with a dock, a cargo yard and a giant statue, and Deadmall Plaza, a moonlit dead mall with two floors and a vault. Guns level up as you get kills, unlocking sights, attachments and camos in the Armory (main menu, or E at a workbench). Press START, pick a map, then Play solo, or Host co-op and share the code, or type a friend\u0027s code and press Join (co-op needs internet). WASD to move, Shift to sprint, mouse to look and fire, hold right mouse to aim down sights, R to reload, C to stab with a knife, E to interact (hold to rebuild boards or revive a friend; also uses the Mystery Box at the SWAT van and the Weapon Overclocker), 1 and 2 or scroll to switch weapons (3 for a third gun with the Extra Limb perk), G grenade, F flame bomb, V landmine, T to throw the Beatboxer, Q to use your Jawbreaker (pick your pack on the start menu, buy with E at a dispenser), Tab for the scoreboard, a PS4 or Xbox controller also works and keys can be changed under CONTROLS, Esc or P pauses a solo game (in co-op Esc frees the cursor, then Q leaves), Alt+F4 quits.",
-                      "whatsNew":  "New fourth map: Deadmall Plaza, a moonlit dead mall with ten stores, two floors, escalators, a vault and rooms you pay to open. New weapons: a crossbow (overclock it and a bolt revives a downed teammate) and the Beatboxer, a boombox that pulls zombies in and then blows up (throw it with T). Eight new jawbreakers from the mall machines. Helper Hand now gets you back up when you play solo. Overclocked wall ammo now costs 3,000. Island: a new army truck that plays music, and enemies no longer get stuck behind the locked stairs in the fort. Everyone needs the same version, so update before you join.",
-                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.26/hood-zombies-0.26.zip",
-                      "size":  430092736,
-                      "sha256":  "ca5bee372aa3ceeba540783de11ba26d9eaffd927da2eacf94bed445e0353d99",
+                      "whatsNew":  "Every SWAT van on every map can now roll every gun, and still the Beatboxer. The MK19 grenade launcher can be overclocked on every map. All jawbreaker machines now cost 500, then 1,500, then 3,000 each round, including the ones in the mall and the Hotel Orion. Controller: you can now reach every jawbreaker in the start menu, and the highlight no longer jumps away. Everyone needs the same version, so update before you join.",
+                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.27/hood-zombies-0.27.zip",
+                      "size":  430065614,
+                      "sha256":  "ff9f98d25651ae578d5b90ddc04834d28dbc505e832d116ef043dadb1fabdd3e",
                       "run":  "HoodZombies.exe",
                       "needsInternet":  false,
-                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.26/hood-zombies-0.26-picture.jpg"
+                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.27/hood-zombies-0.27-picture.jpg"
                   }
               ]
 }
