@@ -24,6 +24,19 @@
                       "run":  "HoodZombies.exe",
                       "needsInternet":  false,
                       "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/hood-zombies-v0.27/hood-zombies-0.27-picture.jpg"
+                  },
+                  {
+                      "id":  "next-gen",
+                      "name":  "Next Gen (Early Beta)",
+                      "version":  "0.1",
+                      "description":  "EARLY BETA: unfinished, so expect rough edges and tell us what feels wrong with Report a bug. A first-person open-world superhero and villain RPG. Fifty years after the stones fell, four in ten were born with something. You were born with a way to take it. Five districts round a crater park, powers to steal, three factions and jobs from their boards. WASD to move, Shift to sprint, mouse to look, left click to attack (hold for heavy), right click to block (tap to parry), tap A, S or D twice to dash, middle click or C to lock on, Q to use a power, R to overclock it, Tab to swap powers, Space to jump, hold E to steal, F to use, B to call backup, Esc to pause. Xbox and PS4 controllers are set up too, but have not been tried with a real one yet.",
+                      "whatsNew":  "First early beta. A city of five districts at night, with a combo fighting system, powers you steal and throw back, enemies that use powers of their own, lock-on, a dodging dash and controller support. It is unfinished: tell us what feels wrong with Report a bug.",
+                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/next-gen-v0.1/next-gen-0.1.zip",
+                      "size":  148669758,
+                      "sha256":  "f4d423a19e8701439a0ebb36ae301af10f6232d1d66c4e0397ba41113850c63f",
+                      "run":  "NextGen.exe",
+                      "needsInternet":  false,
+                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/next-gen-v0.1/next-gen-0.1-picture.jpg"
                   }
               ]
 }
