@@ -28,15 +28,15 @@
                   {
                       "id":  "next-gen",
                       "name":  "Next Gen (Early Beta)",
-                      "version":  "0.2",
-                      "description":  "EARLY BETA: unfinished, so expect rough edges and tell us what feels wrong with Report a bug. A first-person open-world superhero and villain RPG. Fifty years after the stones fell, four in ten were born with something. You were born with a way to take it. A city of five districts round a crater, 16 powers to steal, police, cars that explode, a pawn shop, faction takeovers, and places to rob or defend. You start with bare fists and $40. WASD to move, Shift to sprint, mouse to look, left click to attack (hold for heavy), right click to block (tap to parry), tap A, S or D twice to dash, middle click or C to lock on, Q to use a power, R to overclock it, Tab to swap powers, Space to jump (attack in the air with empty hands for a drop kick), E and F to steal and use things, H for a medkit, B to call backup, M for the map, Esc to pause, where Save and Exit is. Xbox and PS4 controllers are set up too, but have not been tried with a real one yet.",
-                      "whatsNew":  "A big update. The city is rebuilt around the crater. New: police who arrive and make arrests, cars that explode, four new powers, 19 bare-hand blows and a drop kick, a pawn shop and Room 204, four faction takeovers, and a jeweler and an army armory to rob or defend. You now start with bare fists and $40. If you played 0.1, your progress is kept but the starting weapons are gone; you get cash for jobs you finished. On computers without a graphics card, puddle reflections start off (turn them on under Options). It is much bigger and heavier than 0.1: tell us with Report a bug if it runs badly.",
-                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/next-gen-v0.2/next-gen-0.2.zip",
-                      "size":  279277320,
-                      "sha256":  "52e5921359b8caa9e2baa4afd512d609633ab4f53f603ac13cec03aa3cff7ae1",
+                      "version":  "0.3",
+                      "description":  "EARLY BETA: unfinished, so expect rough edges and tell us what feels wrong with Report a bug. A first-person open-world superhero and villain RPG. Fifty years after the stones fell, four in ten were born with something. You were born with a way to take it. A city of five districts round a crater, 16 powers to steal, police and their radio, army checkpoints, cars that explode, a pawn shop, faction takeovers, and places to rob or defend. You start with bare fists and $40. WASD to move, Shift to sprint, mouse to look, left click to attack (hold for heavy), right click to block (tap to parry), tap A, S or D twice to dash, middle click or C to lock on, Q to use a power, R to overclock it, Tab to swap powers, Space to jump (attack in the air with empty hands for a drop kick), E and F to steal and use things, H for a medkit, B to call backup, 1, 2 or 3 to answer a soldier at a checkpoint, M for the map, Esc to pause, where Save and Exit is. Xbox and PS4 controllers are set up too, but have not been tried with a real one yet.",
+                      "whatsNew":  "Fights hit harder: a good blow freezes for a moment and kicks the camera. A gold glint means you can block, red means get out of the way or parry at the last moment. Each power now looks and feels its own way. The city answers back: a police radio, army checkpoints that search you or shake you down, marks left behind after raids and takeovers, and rumors at the pawn shop and Room 204. Fixed: the health bar could start empty, and street events could put people inside benches.",
+                      "url":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/next-gen-v0.3/next-gen-0.3.zip",
+                      "size":  292392505,
+                      "sha256":  "c49e59bdb3a387fb8032a4d640c77fae68020cb58df83f3a509fa6b3bcab443c",
                       "run":  "NextGen.exe",
                       "needsInternet":  false,
-                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/next-gen-v0.2/next-gen-0.2-picture.jpg"
+                      "picture":  "https://github.com/Tappin-Hub/Game-Downloads/releases/download/next-gen-v0.3/next-gen-0.3-picture.jpg"
                   }
               ]
 }
